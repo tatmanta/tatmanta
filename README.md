@@ -38,6 +38,13 @@ Built in Claude Code with custom agents, skills and automated QA. Testing so far
 
 Checks public claims about the US job market against BLS, Census, DOL and IPUMS-CPS data, in Stata and R. The first analysis tested Justin Wolfers' argument that unemployment fell to 4% because of aging and slower immigration, not because people gave up looking. Every published number traces to a table in the repo.
 
+<p align="center">
+<img width="45%" alt="Hiring as a share of jobs: about 830,000 fewer hires a month than today's unemployment rate would normally bring" src="assets/us-labor-market/hiring-gap.png" />
+<img width="45%" alt="What pulled unemployment from 4.5% to 4.0%: aging and slower immigration did most of the work, 10,000 simulations" src="assets/us-labor-market/unemployment-drop-causes.png" />
+</p>
+
+Wolfers' main point held up: aging and slower immigration explain most of the drop, with ranges from 10,000 simulations. The bigger problem is hiring. Employers are making about 830,000 fewer hires a month than a 4% unemployment rate would normally bring, which is why the job market feels much worse than the headline rate.
+
 ### 95% Confidence Interval Quiz
 [Repo](https://github.com/tatmanta/confidence-interval-quiz) · [Live demo](https://ciquiz.systemii.co/)
 
