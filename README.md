@@ -16,6 +16,17 @@ A behavioral health app for wearables, in alpha testing on iOS, watchOS and Garm
 - **Breathing:** short guided sessions (SOS, Recovery, Focus, Pause) built on cyclic sighing at about six breaths a minute.
 - **Left out on purpose:** a 0-100 stress score, streaks and badges.
 
+<p align="center">
+<img width="60%" alt="System II on iPhone and Apple Watch: daily brief, breathing sessions, patterns, check-ins" src="assets/system-ii/app-screens-ios-watchos.jpg" />
+</p>
+
+What the data showed so far: on one wearer's check-ins, neither heart rate nor HRV moved the way textbook stress would predict. HRV didn't fall as reported stress rose (its trend line tilts slightly up), and heart rate stayed flat. That gap between felt and measured stress is what the product is built around.
+
+<p align="center">
+<img width="45%" alt="HRV (RMSSD) against self-reported stress: slightly higher, not lower, at higher stress" src="assets/system-ii/hrv-vs-perceived-stress.png" />
+<img width="45%" alt="Heart rate against self-reported stress: flat across stress levels" src="assets/system-ii/hr-vs-perceived-stress.png" />
+</p>
+
 Built in Claude Code with custom agents, skills and automated QA. Testing so far is three months of chest-strap data from one wearer; a group of test users is next.
 
 ---
