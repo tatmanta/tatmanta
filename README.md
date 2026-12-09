@@ -5,17 +5,18 @@ Behavioral-science-driven product builder and marketing strategist. Builds syste
 ## Highlighted project
 
 ### System II
-[Product overview](https://systemii.co/product-overview/) · [Analysis repo](https://github.com/tatmanta/sii-pva-analysis)
+[Product overview](https://systemii.co/product-overview/) · [Write-up](https://travisandrewtatman.substack.com/p/system-ii-a-behavioral-health-product)
 
-A wearable health app for better decisions and cognitive performance. It compares the stress a person says they feel with what their heart rate and heart rate variability (HRV) show, and points out the moments when the two disagree.
+A behavioral health app for wearables, in alpha testing on iOS, watchOS and Garmin. Most wearables give a stress score that's hard to read or act on. System II compares the stress a person says they feel with what their body shows, and helps them build the habit of noticing it on their own.
 
-- Took System II from discovery to closed alpha, connecting a Polar H10 ECG strap, Garmin, Apple Watch and Oura Ring (sleep via HealthKit) to iOS, watchOS and Connect IQ apps.
-- Turns heart rate, HRV and sleep data into a daily Recovery score, trends and check-ins.
-- Logged 27.7K HRV readings: 62% from the ECG strap and 14% from Garmin and Apple Watch.
-- Tested 49 signals against 610 self-reported check-ins. In 63% of check-ins where stress was reported, heart rate rose less than 5%, so a heart-rate trigger alone would have missed most of those moments.
-- Built in Claude Code with custom agents, skills and automated QA. Signals are backtested in R and Python before they reach the app.
+- **Signals:** heart rate and heart rate variability from a chest ECG strap, movement and posture from the phone, and sleep from a wrist wearable or ring.
+- **Detection:** flags heart rate rises against the wearer's own baseline, with movement, posture and recent exercise screened out first.
+- **Daily view:** the day's three highest readings, quick stress check-ins (0-10 scale plus what was going on), and calendar context.
+- **Patterns:** trends over time, plus how sleep, standing, breathing sessions and work time line up with stress over 7, 14 or 30 days.
+- **Breathing:** short guided sessions (SOS, Recovery, Focus, Pause) built on cyclic sighing at about six breaths a minute.
+- **Left out on purpose:** a 0-100 stress score, streaks and badges.
 
-Results so far come from one wearer (the founder) and haven't been tested on other users yet. The analysis repo has the R scripts and data, including the tests that went against the original hypotheses.
+Built in Claude Code with custom agents, skills and automated QA. Testing so far is three months of chest-strap data from one wearer; a group of test users is next.
 
 ---
 
