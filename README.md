@@ -12,7 +12,7 @@ A wearable health app for better decisions and cognitive performance. It compare
 - Took System II from discovery to closed alpha, connecting a Polar H10 ECG strap, Garmin, Apple Watch and Oura Ring (sleep via HealthKit) to iOS, watchOS and Connect IQ apps.
 - Turns heart rate, HRV and sleep data into a daily Recovery score, trends and check-ins.
 - Logged 27.7K HRV readings: 62% from the ECG strap and 14% from Garmin and Apple Watch.
-- Tested 49 signals against 610 self-reported check-ins. In 63% of check-ins where stress was reported, heart rate rose less than 5%, so heart rate alone misses most of the stress people feel.
+- Tested 49 signals against 610 self-reported check-ins. In 63% of check-ins where stress was reported, heart rate rose less than 5%, so a heart-rate trigger alone would have missed most of those moments.
 - Built in Claude Code with custom agents, skills and automated QA. Signals are backtested in R and Python before they reach the app.
 
 Results so far come from one wearer (the founder) and haven't been tested on other users yet. The analysis repo has the R scripts and data, including the tests that went against the original hypotheses.
